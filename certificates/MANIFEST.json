@@ -1,0 +1,92 @@
+{
+  "ast_audit": {
+    "ast_nodes": 3625,
+    "file": "verify_sssp_barriers.py",
+    "violations": 0
+  },
+  "certificate_count": 16,
+  "certificates": [
+    {
+      "mode": "RADIAL_EXCURSION_THRESHOLDS",
+      "name": "C01_exact_Kcrit_and_3vertex_tightness",
+      "sha256": "1fa10d52eda19101242e47a5c576bcc7d255531340044b12580d52f0de90e0a2"
+    },
+    {
+      "mode": "RADIAL_EXCURSION_THRESHOLDS",
+      "name": "C02_alpha_half_K8_vs_K16_sharpening",
+      "sha256": "65afadfe7c50bea2560854d6ba7a23f223f4e0aaee05720b7e8fffdf2c6cbdf1"
+    },
+    {
+      "mode": "RADIAL_EXCURSION_THRESHOLDS",
+      "name": "C03_exhaustive_radial_excursion_forbiddance",
+      "sha256": "08bd195c035f3048bf376cb651520cd8e4c50a07010374a189f8c17710d0b6ba"
+    },
+    {
+      "mode": "RADIAL_EXCURSION_THRESHOLDS",
+      "name": "C04_surviving_radial_weight_factor",
+      "sha256": "d2e33532d4be11ce54fd77c18792f1333a07fd5582569e42e5d85c794c5ec41e"
+    },
+    {
+      "mode": "P_BAND_TOWER_CONSERVATION",
+      "name": "C05_p_band_tower_collapse_exact_table",
+      "sha256": "17760db30a9ee5c30ffe692e1d43f63c962ff0e60773b043bb9c5b460d4b1cae"
+    },
+    {
+      "mode": "P_BAND_TOWER_CONSERVATION",
+      "name": "C06_astronomical_tower_separation",
+      "sha256": "bb2c7f7fe8dcfb31a2d6b017c9b3b20d2b296ce82cc5dcddb3da26a4e70bb4e0"
+    },
+    {
+      "mode": "P_BAND_TOWER_CONSERVATION",
+      "name": "C07_union_by_rank_binomial_invariant",
+      "sha256": "754901d121674f5af0d36888611220559e4dddc65ed8ee363259a6d0577cdb53"
+    },
+    {
+      "mode": "P_BAND_TOWER_CONSERVATION",
+      "name": "C08_multipass_growthpass_coefficients",
+      "sha256": "0722a37ee3504ce7d9c9ff13264418e72de9f7ce6fa2a1ebdb7e98f250ba903d"
+    },
+    {
+      "mode": "OCTAVE_DECISION_TREE_BARRIER",
+      "name": "C09_exhaustive_catalan_binary_tree_epl_tightness",
+      "sha256": "3c3736f95d66b14f479dd0c65d5c10fab3f6d21bc7a5cf9432ec49705595cc73"
+    },
+    {
+      "mode": "OCTAVE_DECISION_TREE_BARRIER",
+      "name": "C10_yao_minimax_octave_expected_depth",
+      "sha256": "ce60288f51a2805e61c841aa3b2ffbdef09d825e7108d55bb320ad4db4662cad"
+    },
+    {
+      "mode": "OCTAVE_DECISION_TREE_BARRIER",
+      "name": "C11_dyadic_midpoint_separation_witness",
+      "sha256": "434a116c0e5fc7d4f1db09e6e3967711dd505b2b7980c5a06ac763eb83cee0dd"
+    },
+    {
+      "mode": "OCTAVE_DECISION_TREE_BARRIER",
+      "name": "C12_octave_decision_log3_scaling",
+      "sha256": "9adff1092d0e42c91edd2e2379ef91592146729421d85eab266b20a07e058a7c"
+    },
+    {
+      "mode": "MOORE_PEELING_AND_OUTER_THRESHOLDS",
+      "name": "C13_moore_2core_girth_halving_table",
+      "sha256": "683698dd332e5e9d4228fa8e94175d2e444a972d78e8f160a97a378c7e737344"
+    },
+    {
+      "mode": "MOORE_PEELING_AND_OUTER_THRESHOLDS",
+      "name": "C14_exact_outer_threshold_N0_table",
+      "sha256": "b62bd615045974d08d6dd6c39fe6bd1d71cf3a573db79e2afb4c3e44646aef3a"
+    },
+    {
+      "mode": "MOORE_PEELING_AND_OUTER_THRESHOLDS",
+      "name": "C15_exact_local_threshold_2L4",
+      "sha256": "689adde426964c03107edc504065b4c99fddb3674825ad9268bd5ebd885064af"
+    },
+    {
+      "mode": "MOORE_PEELING_AND_OUTER_THRESHOLDS",
+      "name": "C16_pivot_budget_absorption_b_L4",
+      "sha256": "b2539f12d8435df7c3f9fd97a8c1df282d2c09aeecee905fdf05f26b30ab2b67"
+    }
+  ],
+  "manifest_sha256": "b13717af85567f5e094a39696a2bdf2256cb0587f4febaf2975f24c7ae7eca50",
+  "paper": "Paper 136 - Exact Radial Excursion Thresholds, p-Band Tower Conservation, Octave Decision Barrier, and 172-Order Outer Threshold Sharpening for Almost-Linear SSSP"
+}

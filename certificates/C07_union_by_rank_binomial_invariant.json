@@ -1,0 +1,17 @@
+{
+  "mode": "P_BAND_TOWER_CONSERVATION",
+  "name": "C07_union_by_rank_binomial_invariant",
+  "payload": {
+    "k": 64,
+    "max_roots_by_rank": {
+      "0": 64,
+      "1": 32,
+      "2": 16,
+      "3": 8,
+      "4": 4,
+      "5": 2,
+      "6": 1
+    }
+  },
+  "sha256": "754901d121674f5af0d36888611220559e4dddc65ed8ee363259a6d0577cdb53"
+}

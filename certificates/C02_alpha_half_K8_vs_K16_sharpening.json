@@ -1,0 +1,16 @@
+{
+  "mode": "RADIAL_EXCURSION_THRESHOLDS",
+  "name": "C02_alpha_half_K8_vs_K16_sharpening",
+  "payload": {
+    "K4_reduction_factor": 16,
+    "bottleneck_4K2_new": 256,
+    "bottleneck_4K2_old": 1024,
+    "bottleneck_reduction_factor": 4,
+    "lemma81_K": 16,
+    "min_int_K": 5,
+    "min_pow2_K": 8,
+    "one_sided_K_crit": "7",
+    "two_sided_K_crit": "4"
+  },
+  "sha256": "65afadfe7c50bea2560854d6ba7a23f223f4e0aaee05720b7e8fffdf2c6cbdf1"
+}

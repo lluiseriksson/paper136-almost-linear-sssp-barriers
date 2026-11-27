@@ -1,0 +1,51 @@
+{
+  "mode": "OCTAVE_DECISION_TREE_BARRIER",
+  "name": "C10_yao_minimax_octave_expected_depth",
+  "payload": {
+    "rows": [
+      {
+        "M": 4,
+        "N": 3,
+        "guaranteed_floor": 6,
+        "min_avg_depth": "6",
+        "profiles": 64
+      },
+      {
+        "M": 4,
+        "N": 4,
+        "guaranteed_floor": 8,
+        "min_avg_depth": "8",
+        "profiles": 256
+      },
+      {
+        "M": 8,
+        "N": 3,
+        "guaranteed_floor": 9,
+        "min_avg_depth": "9",
+        "profiles": 512
+      },
+      {
+        "M": 8,
+        "N": 4,
+        "guaranteed_floor": 12,
+        "min_avg_depth": "12",
+        "profiles": 4096
+      },
+      {
+        "M": 16,
+        "N": 3,
+        "guaranteed_floor": 12,
+        "min_avg_depth": "12",
+        "profiles": 4096
+      },
+      {
+        "M": 32,
+        "N": 2,
+        "guaranteed_floor": 10,
+        "min_avg_depth": "10",
+        "profiles": 1024
+      }
+    ]
+  },
+  "sha256": "ce60288f51a2805e61c841aa3b2ffbdef09d825e7108d55bb320ad4db4662cad"
+}

@@ -1,0 +1,39 @@
+{
+  "mode": "MOORE_PEELING_AND_OUTER_THRESHOLDS",
+  "name": "C16_pivot_budget_absorption_b_L4",
+  "payload": {
+    "rows": [
+      {
+        "L_N": 17,
+        "absorbs_t_L4_le_N": true,
+        "b_L4": 83521,
+        "t_pivots": 1
+      },
+      {
+        "L_N": 20,
+        "absorbs_t_L4_le_N": true,
+        "b_L4": 160000,
+        "t_pivots": 6
+      },
+      {
+        "L_N": 30,
+        "absorbs_t_L4_le_N": true,
+        "b_L4": 810000,
+        "t_pivots": 1325
+      },
+      {
+        "L_N": 50,
+        "absorbs_t_L4_le_N": true,
+        "b_L4": 6250000,
+        "t_pivots": 180143985
+      },
+      {
+        "L_N": 100,
+        "absorbs_t_L4_le_N": true,
+        "b_L4": 100000000,
+        "t_pivots": 12676506002282294014967
+      }
+    ]
+  },
+  "sha256": "b2539f12d8435df7c3f9fd97a8c1df282d2c09aeecee905fdf05f26b30ab2b67"
+}

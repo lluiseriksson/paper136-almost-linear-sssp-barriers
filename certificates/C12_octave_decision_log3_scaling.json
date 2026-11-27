@@ -1,0 +1,58 @@
+{
+  "mode": "OCTAVE_DECISION_TREE_BARRIER",
+  "name": "C12_octave_decision_log3_scaling",
+  "payload": {
+    "rows": [
+      {
+        "L_N": 17,
+        "M_octaves_e4": 17,
+        "M_octaves_e64": 262,
+        "floor_log2_M_e4": 4,
+        "floor_log2_M_e64": 8
+      },
+      {
+        "L_N": 32,
+        "M_octaves_e4": 21,
+        "M_octaves_e64": 321,
+        "floor_log2_M_e4": 4,
+        "floor_log2_M_e64": 8
+      },
+      {
+        "L_N": 64,
+        "M_octaves_e4": 25,
+        "M_octaves_e64": 385,
+        "floor_log2_M_e4": 4,
+        "floor_log2_M_e64": 8
+      },
+      {
+        "L_N": 128,
+        "M_octaves_e4": 29,
+        "M_octaves_e64": 449,
+        "floor_log2_M_e4": 4,
+        "floor_log2_M_e64": 8
+      },
+      {
+        "L_N": 256,
+        "M_octaves_e4": 33,
+        "M_octaves_e64": 513,
+        "floor_log2_M_e4": 5,
+        "floor_log2_M_e64": 9
+      },
+      {
+        "L_N": 589,
+        "M_octaves_e4": 37,
+        "M_octaves_e64": 589,
+        "floor_log2_M_e4": 5,
+        "floor_log2_M_e64": 9
+      },
+      {
+        "L_N": 1024,
+        "M_octaves_e4": 41,
+        "M_octaves_e64": 641,
+        "floor_log2_M_e4": 5,
+        "floor_log2_M_e64": 9
+      }
+    ]
+  },
+  "sha256": "9adff1092d0e42c91edd2e2379ef91592146729421d85eab266b20a07e058a7c"
+}

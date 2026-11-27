@@ -1,0 +1,10 @@
+{
+  "mode": "MOORE_PEELING_AND_OUTER_THRESHOLDS",
+  "name": "C15_exact_local_threshold_2L4",
+  "payload": {
+    "L_star_local": 18,
+    "N_loc_exact": 209953,
+    "prev_N_check": true
+  },
+  "sha256": "689adde426964c03107edc504065b4c99fddb3674825ad9268bd5ebd885064af"
+}

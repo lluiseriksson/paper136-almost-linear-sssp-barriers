@@ -1,0 +1,16 @@
+{
+  "mode": "OCTAVE_DECISION_TREE_BARRIER",
+  "name": "C11_dyadic_midpoint_separation_witness",
+  "payload": {
+    "M": 4,
+    "min_coordinate_gap": 3,
+    "profiles_N3": 64,
+    "scaled_midpoints": [
+      3,
+      6,
+      12,
+      24
+    ]
+  },
+  "sha256": "434a116c0e5fc7d4f1db09e6e3967711dd505b2b7980c5a06ac763eb83cee0dd"
+}

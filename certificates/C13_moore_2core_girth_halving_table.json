@@ -1,0 +1,73 @@
+{
+  "mode": "MOORE_PEELING_AND_OUTER_THRESHOLDS",
+  "name": "C13_moore_2core_girth_halving_table",
+  "payload": {
+    "rows": [
+      {
+        "g_halved": 5,
+        "g_lemma62": 15,
+        "lemma62_edges": 8,
+        "max_edges_exact": 5,
+        "min_r": 2,
+        "t": 4
+      },
+      {
+        "g_halved": 5,
+        "g_lemma62": 19,
+        "lemma62_edges": 16,
+        "max_edges_exact": 13,
+        "min_r": 2,
+        "t": 8
+      },
+      {
+        "g_halved": 7,
+        "g_lemma62": 23,
+        "lemma62_edges": 32,
+        "max_edges_exact": 29,
+        "min_r": 3,
+        "t": 16
+      },
+      {
+        "g_halved": 11,
+        "g_lemma62": 31,
+        "lemma62_edges": 128,
+        "max_edges_exact": 125,
+        "min_r": 5,
+        "t": 64
+      },
+      {
+        "g_halved": 15,
+        "g_lemma62": 39,
+        "lemma62_edges": 512,
+        "max_edges_exact": 509,
+        "min_r": 7,
+        "t": 256
+      },
+      {
+        "g_halved": 19,
+        "g_lemma62": 47,
+        "lemma62_edges": 2048,
+        "max_edges_exact": 2045,
+        "min_r": 9,
+        "t": 1024
+      },
+      {
+        "g_halved": 31,
+        "g_lemma62": 71,
+        "lemma62_edges": 131072,
+        "max_edges_exact": 131069,
+        "min_r": 15,
+        "t": 65536
+      },
+      {
+        "g_halved": 39,
+        "g_lemma62": 87,
+        "lemma62_edges": 2097152,
+        "max_edges_exact": 2097149,
+        "min_r": 19,
+        "t": 1048576
+      }
+    ]
+  },
+  "sha256": "683698dd332e5e9d4228fa8e94175d2e444a972d78e8f160a97a378c7e737344"
+}

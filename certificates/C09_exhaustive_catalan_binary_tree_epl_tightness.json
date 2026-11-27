@@ -1,0 +1,72 @@
+{
+  "mode": "OCTAVE_DECISION_TREE_BARRIER",
+  "name": "C09_exhaustive_catalan_binary_tree_epl_tightness",
+  "payload": {
+    "rows": [
+      {
+        "L": 2,
+        "catalan_count": 1,
+        "exact_lb": 2,
+        "floor_log2_L": 1,
+        "min_epl": 2
+      },
+      {
+        "L": 3,
+        "catalan_count": 2,
+        "exact_lb": 5,
+        "floor_log2_L": 1,
+        "min_epl": 5
+      },
+      {
+        "L": 4,
+        "catalan_count": 5,
+        "exact_lb": 8,
+        "floor_log2_L": 2,
+        "min_epl": 8
+      },
+      {
+        "L": 5,
+        "catalan_count": 14,
+        "exact_lb": 12,
+        "floor_log2_L": 2,
+        "min_epl": 12
+      },
+      {
+        "L": 6,
+        "catalan_count": 42,
+        "exact_lb": 16,
+        "floor_log2_L": 2,
+        "min_epl": 16
+      },
+      {
+        "L": 7,
+        "catalan_count": 132,
+        "exact_lb": 20,
+        "floor_log2_L": 2,
+        "min_epl": 20
+      },
+      {
+        "L": 8,
+        "catalan_count": 429,
+        "exact_lb": 24,
+        "floor_log2_L": 3,
+        "min_epl": 24
+      },
+      {
+        "L": 9,
+        "catalan_count": 1430,
+        "exact_lb": 29,
+        "floor_log2_L": 3,
+        "min_epl": 29
+      },
+      {
+        "L": 10,
+        "catalan_count": 4862,
+        "exact_lb": 34,
+        "floor_log2_L": 3,
+        "min_epl": 34
+      }
+    ]
+  },
+  "sha256": "3c3736f95d66b14f479dd0c65d5c10fab3f6d21bc7a5cf9432ec49705595cc73"
+}

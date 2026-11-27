@@ -1,0 +1,21 @@
+{
+  "mode": "P_BAND_TOWER_CONSERVATION",
+  "name": "C06_astronomical_tower_separation",
+  "payload": {
+    "L_k": 1048577,
+    "p3_b1": 5,
+    "p3_bands": [
+      5,
+      21,
+      1048578
+    ],
+    "p4_b1": 3,
+    "p4_bands": [
+      3,
+      5,
+      21,
+      1048578
+    ]
+  },
+  "sha256": "bb2c7f7fe8dcfb31a2d6b017c9b3b20d2b296ce82cc5dcddb3da26a4e70bb4e0"
+}

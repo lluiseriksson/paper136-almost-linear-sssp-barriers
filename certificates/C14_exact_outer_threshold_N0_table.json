@@ -1,0 +1,69 @@
+{
+  "mode": "MOORE_PEELING_AND_OUTER_THRESHOLDS",
+  "name": "C14_exact_outer_threshold_N0_table",
+  "payload": {
+    "L_star_4": 17,
+    "L_star_64": 589,
+    "N0_4_exact": 83522,
+    "N0_64_digits": 178,
+    "N0_64_sha256": "e2f7bb3ea25511c57e2f2ee2ef0ac63caf2c42f5c3f80ca7ac2609d01fa6469b",
+    "digit_reduction": 173,
+    "rows": [
+      {
+        "L_star": 5,
+        "N0_digits": 2,
+        "N0_prefix_or_exact": "26",
+        "exponent_e": 2
+      },
+      {
+        "L_star": 10,
+        "N0_digits": 4,
+        "N0_prefix_or_exact": "1001",
+        "exponent_e": 3
+      },
+      {
+        "L_star": 17,
+        "N0_digits": 5,
+        "N0_prefix_or_exact": "83522",
+        "exponent_e": 4
+      },
+      {
+        "L_star": 23,
+        "N0_digits": 7,
+        "N0_prefix_or_exact": "6436344",
+        "exponent_e": 5
+      },
+      {
+        "L_star": 30,
+        "N0_digits": 9,
+        "N0_prefix_or_exact": "729000001",
+        "exponent_e": 6
+      },
+      {
+        "L_star": 44,
+        "N0_digits": 14,
+        "N0_prefix_or_exact": "14048223625217",
+        "exponent_e": 8
+      },
+      {
+        "L_star": 109,
+        "N0_digits": 33,
+        "N0_prefix_or_exact": "397030588105...(33 digits)",
+        "exponent_e": 16
+      },
+      {
+        "L_star": 257,
+        "N0_digits": 78,
+        "N0_prefix_or_exact": "131177680263...(78 digits)",
+        "exponent_e": 32
+      },
+      {
+        "L_star": 589,
+        "N0_digits": 178,
+        "N0_prefix_or_exact": "193811198143...(178 digits)",
+        "exponent_e": 64
+      }
+    ]
+  },
+  "sha256": "b62bd615045974d08d6dd6c39fe6bd1d71cf3a573db79e2afb4c3e44646aef3a"
+}

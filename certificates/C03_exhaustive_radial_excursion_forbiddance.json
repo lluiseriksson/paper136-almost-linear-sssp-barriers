@@ -1,0 +1,15 @@
+{
+  "mode": "RADIAL_EXCURSION_THRESHOLDS",
+  "name": "C03_exhaustive_radial_excursion_forbiddance",
+  "payload": {
+    "K_values": [
+      5,
+      6,
+      8,
+      16
+    ],
+    "all_strictly_shorter": true,
+    "grid_checks": 360
+  },
+  "sha256": "08bd195c035f3048bf376cb651520cd8e4c50a07010374a189f8c17710d0b6ba"
+}

@@ -1,0 +1,201 @@
+{
+  "mode": "P_BAND_TOWER_CONSERVATION",
+  "name": "C05_p_band_tower_collapse_exact_table",
+  "payload": {
+    "rows": [
+      {
+        "bands_p3": [
+          3,
+          4,
+          12
+        ],
+        "bands_p4": [
+          2,
+          3,
+          4,
+          12
+        ],
+        "bands_p5": [
+          2,
+          2,
+          3,
+          4,
+          12
+        ],
+        "log2_k": 10,
+        "per_item_p3_bound": 5,
+        "per_item_p4_bound": 5,
+        "per_item_p5_bound": 6
+      },
+      {
+        "bands_p3": [
+          3,
+          5,
+          22
+        ],
+        "bands_p4": [
+          2,
+          3,
+          5,
+          22
+        ],
+        "bands_p5": [
+          2,
+          2,
+          3,
+          5,
+          22
+        ],
+        "log2_k": 20,
+        "per_item_p3_bound": 5,
+        "per_item_p4_bound": 5,
+        "per_item_p5_bound": 6
+      },
+      {
+        "bands_p3": [
+          3,
+          6,
+          42
+        ],
+        "bands_p4": [
+          2,
+          3,
+          6,
+          42
+        ],
+        "bands_p5": [
+          2,
+          2,
+          3,
+          6,
+          42
+        ],
+        "log2_k": 40,
+        "per_item_p3_bound": 5,
+        "per_item_p4_bound": 5,
+        "per_item_p5_bound": 6
+      },
+      {
+        "bands_p3": [
+          3,
+          7,
+          66
+        ],
+        "bands_p4": [
+          2,
+          3,
+          7,
+          66
+        ],
+        "bands_p5": [
+          2,
+          2,
+          3,
+          7,
+          66
+        ],
+        "log2_k": 64,
+        "per_item_p3_bound": 5,
+        "per_item_p4_bound": 5,
+        "per_item_p5_bound": 6
+      },
+      {
+        "bands_p3": [
+          4,
+          8,
+          130
+        ],
+        "bands_p4": [
+          3,
+          4,
+          8,
+          130
+        ],
+        "bands_p5": [
+          2,
+          3,
+          4,
+          8,
+          130
+        ],
+        "log2_k": 128,
+        "per_item_p3_bound": 6,
+        "per_item_p4_bound": 6,
+        "per_item_p5_bound": 6
+      },
+      {
+        "bands_p3": [
+          4,
+          9,
+          258
+        ],
+        "bands_p4": [
+          3,
+          4,
+          9,
+          258
+        ],
+        "bands_p5": [
+          2,
+          3,
+          4,
+          9,
+          258
+        ],
+        "log2_k": 256,
+        "per_item_p3_bound": 6,
+        "per_item_p4_bound": 6,
+        "per_item_p5_bound": 6
+      },
+      {
+        "bands_p3": [
+          4,
+          10,
+          514
+        ],
+        "bands_p4": [
+          3,
+          4,
+          10,
+          514
+        ],
+        "bands_p5": [
+          2,
+          3,
+          4,
+          10,
+          514
+        ],
+        "log2_k": 512,
+        "per_item_p3_bound": 6,
+        "per_item_p4_bound": 6,
+        "per_item_p5_bound": 6
+      },
+      {
+        "bands_p3": [
+          4,
+          11,
+          1026
+        ],
+        "bands_p4": [
+          3,
+          4,
+          11,
+          1026
+        ],
+        "bands_p5": [
+          2,
+          3,
+          4,
+          11,
+          1026
+        ],
+        "log2_k": 1024,
+        "per_item_p3_bound": 6,
+        "per_item_p4_bound": 6,
+        "per_item_p5_bound": 6
+      }
+    ]
+  },
+  "sha256": "17760db30a9ee5c30ffe692e1d43f63c962ff0e60773b043bb9c5b460d4b1cae"
+}
